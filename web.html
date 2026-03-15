@@ -9,14 +9,17 @@
 <!-- 背景顏色 -->
 <style>
 body {
-   
-    background: linear-gradient(180deg, #ffffff 0%, #ffdfe9 100%);
-    background-attachment: fixed; 
+   background: linear-gradient(180deg, #ffffff 0%, #ffdfe9 100%);
+   background-attachment: scroll ;  /*滾動條*/
 }
 
 </style>
 <body>
   <!-- 背景 -->
+  <style>
+
+    
+  </style>
 
   <!-- 第一區塊 豬隻品種介紹 -->
 
@@ -65,7 +68,7 @@ body {
   cursor: pointer;
   
   
-  position:fixed;   
+  position: absolute;   
   left: 20px;           
   top: 25px;            
 }
@@ -118,8 +121,6 @@ body {
     transition: all 0.3s ease; 
     border: 1px solid transparent;
 }
-
-
 .nav-btn:hover {
     background-color: #ffcbd5;
     color: white;
@@ -148,23 +149,13 @@ body {
     display: flex;
     justify-content: space-around; 
     align-items: center;
-    
-   
     width: 80%;           
     margin: 30px auto;   
-    
-    
     border: 4px dashed #ffdada; 
-    
-    
     padding: 25px 15px;
     border-radius: 30px;
-    
-    
     background-color: #ffffff; 
 }
-
-
 .k1 img {
     width: 70px; 
     height: auto;
@@ -175,6 +166,7 @@ body {
     transform: scale(1.2) rotate(10deg);
 }
 </style>
+
 <!-- 目錄排版結束 -->
 
 
@@ -268,24 +260,15 @@ body {
     <!-- 全部豬隻名稱排版 -->
 
 <style>
- 
-    h3 {
-    
+h3 {
+    display:flex;
     border-left: 8px solid #ff99ab; 
-    
-    
     background: linear-gradient(90deg, #fff0f3 0%, transparent 100%);
-    
-    
     padding: 10px 20px;
-    
-   
     color: #444;
     margin-top: 50px;    
     margin-bottom: 20px; 
     border-radius: 5px;  
-    
-    
     border-bottom: 1px dashed #ffcbd5;
 }
  </style>
@@ -299,6 +282,7 @@ img {
     box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
 }
   </style>
+
 <!-- 第四區塊 補充小百科區 -->
 
 
@@ -483,29 +467,3 @@ ul li a:hover {
     });
   });
 </script>
-<style>
-@media (max-width: 768px) {
-   
-    img {
-        max-width: 90% !important;
-        height: auto !important;
-    }
-
-    
-    .a1 {
-        width: 100% !important;
-        flex-direction: column;
-        text-align: center;
-    }
-
-    
-    .main-container {
-        display: block !important;
-    }
-    
-    .fun-fact-sidebar {
-        width: 90% !important;
-        margin: 20px auto !important;
-    }
-}
-</style>
